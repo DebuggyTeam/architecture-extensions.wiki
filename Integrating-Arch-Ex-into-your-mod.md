@@ -27,7 +27,7 @@ In `src/main/java/com/example/<modID>/`, add the following java files:
 ```java
 public final class ExampleModBlockGroups {
     public static final BlockGroup STONE = BlockGroup.of(
-        new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "minecraft:block/stone", RecipeConfigurator.STONECUTTER, MapColor.STONE_GRAY)
+        new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "examplemod:block/malachite", RecipeConfigurator.STONECUTTER, MapColor.LIME_GREEN)
     )
 }
 ```
