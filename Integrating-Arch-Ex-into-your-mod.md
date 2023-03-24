@@ -7,24 +7,29 @@ In `build.gradle` add:
 dependencies {
     // Your other dependencies for your project
 
-    modImplementation "maven.modrinth:tablesaw:<versionID>"
+    modImplementation "maven.modrinth:arch-ex:<versionID>"
 }
 ```
 Note: You can get [version IDs here](https://modrinth.com/mod/arch-ex/versions).
 
 In `quilt.mod.json`, add
 ```json
+***
+
 "entrypoints": {
     "init": "com.example.<modID>.ExampleMod",
     //arch-ex entrypoint?
 }
 ```
 
-In `src/main/java/com/example/<modID>/`, add a java file named `ExampleModBlockGroups`and populate it with the following:
+In `src/main/java/com/example/<modID>/`, add a java file named `ExampleModIntegration`and populate it with the following:
 ```java
-public final class ExampleModBlockGroups {
-    public static final BlockGroup SOMETHING = BlockGroup.of(
-        //example mod blocks
-    );
+public final class ExampleModIntegration implements ArchExIntegration {
+    public static final ExampleModIntegration INSTANCE = new ExampleModIntegration();
+
+    @Override
+    public void itemGroups(Consumer<ItemGroup> itemGroupConsumer) {
+        itemGroupConsumer.accept(ArchitectureExtensions.ITEM_GROUP);
+    }
 }
 ```
