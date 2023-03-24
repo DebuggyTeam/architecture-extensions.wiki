@@ -28,6 +28,12 @@ public final class ExampleModIntegration implements ArchExIntegration {
     public static final ExampleModIntegration INSTANCE = new ExampleModIntegration();
 
     @Override
+    public void integrate(Context ctx) {
+    //ctx.makeArchExBlocks(BlockType type, BlockGroup... groups);
+    ctx.makeArchExBlocks(BlockType.ARCH, ExampleModBlockGroups.STONE, ...);
+    }
+
+    @Override
     public void itemGroups(Consumer<ItemGroup> itemGroupConsumer) {
         itemGroupConsumer.accept(ArchitectureExtensions.ITEM_GROUP);
     }
