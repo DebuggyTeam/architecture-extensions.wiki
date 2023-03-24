@@ -16,11 +16,12 @@ In `quilt.mod.json`, add
 ```json
 "entrypoints": {
     "init": "com.example.<modID>.ExampleMod",
-    "architecture_extensions": "com.example.<modID>.????"
+    "architecture_extensions": "com.example.<modID>.ArchExIntegration"
 }
 
 ```
 In `src/main/java/com/example/<modID>/`, add the following java files:
+
 `ExampleModBlockGroups`
 ```java
 public final class ExampleModBlockGroups {
