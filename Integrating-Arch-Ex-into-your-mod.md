@@ -14,11 +14,9 @@ Note: You can get [version IDs here](https://modrinth.com/mod/arch-ex/versions).
 
 In `quilt.mod.json`, add
 ```json
-***
-
 "entrypoints": {
     "init": "com.example.<modID>.ExampleMod",
-    //arch-ex entrypoint?
+    "architecture_extensions": "com.example.<modID>.????"
 }
 
 ```
@@ -35,8 +33,6 @@ public final class ExampleModBlockGroups {
 `ExampleModIntegration`
 ```java
 public final class ExampleModIntegration implements ArchExIntegration {
-    public static final ExampleModIntegration INSTANCE = new ExampleModIntegration();
-
     @Override
     public void integrate(Context ctx) {
     //ctx.makeArchExBlocks(BlockType type, BlockGroup... groups);
