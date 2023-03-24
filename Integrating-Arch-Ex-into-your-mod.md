@@ -22,27 +22,31 @@ In `quilt.mod.json`, add
 ```
 In `src/main/java/com/example/<modID>/`, add the following java files:
 
-`ExampleModBlockGroups`
-```java
-public final class ExampleModBlockGroups {
-    public static final BlockGroup STONE = BlockGroup.of(
-        new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "examplemod:block/malachite", RecipeConfigurator.STONECUTTER, MapColor.LIME_GREEN)
-    )
-}
-```
-
 `ExampleModIntegration`
 ```java
 public final class ExampleModIntegration implements ArchExIntegration {
     @Override
     public void integrate(Context ctx) {
-    //ctx.makeArchExBlocks(BlockType type, BlockGroup... groups);
-    ctx.makeArchExBlocks(BlockType.ARCH, ExampleModBlockGroups.STONE, ...);
+      BlockGroup stone = BlockGroup.of(
+        new BlockGroup.groupedBlock(...)
+      );
+      //ctx.makeArchExBlocks(BlockType type, BlockGroup... groups);
+      ctx.makeArchExBlocks(BlockType.ARCH, ExampleModBlockGroups.stone);
     }
 
     @Override
     public void itemGroups(Consumer<ItemGroup> itemGroupConsumer) {
         itemGroupConsumer.accept(ArchitectureExtensions.ITEM_GROUP);
     }
+}
+```
+
+If your mod has a lot of blockgroups, you can do the following:
+`ExampleModBlockGroups`
+```java
+public final class ExampleModBlockGroups {
+    public BlockGroup STONE = BlockGroup.of(
+        new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "examplemod:block/malachite", RecipeConfigurator.STONECUTTER, MapColor.LIME_GREEN)
+    )
 }
 ```
