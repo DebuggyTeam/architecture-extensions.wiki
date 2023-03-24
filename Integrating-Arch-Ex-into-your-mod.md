@@ -16,7 +16,7 @@ In `quilt.mod.json`, add
 ```json
 "entrypoints": {
     "init": "com.example.<modID>.ExampleMod",
-    "architecture_extensions": "com.example.<modID>.ArchExIntegration"
+    "architecture_extensions": "com.example.<modID>.ExampleModIntegration"
 }
 
 ```
