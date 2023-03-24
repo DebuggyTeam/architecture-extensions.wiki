@@ -1,3 +1,2 @@
 Welcome to the architecture-extensions wiki!
-
-The wiki is pretty basic for now.
+If you're looking to integrate Arch-Ex into your mod. Head to 
