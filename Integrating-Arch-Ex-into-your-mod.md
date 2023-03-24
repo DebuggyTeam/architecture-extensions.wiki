@@ -21,8 +21,16 @@ In `quilt.mod.json`, add
     //arch-ex entrypoint?
 }
 ```
+In `src/main/java/com/example/<modID>/`, add the following java files:
+`ExampleModBlockGroups`
+```java
+public final class ExampleModBlockGroups {
+    public static final BlockGroup STONE = BlockGroup.of(
+        new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "minecraft:block/stone", RecipeConfigurator.STONECUTTER, MapColor.STONE_GRAY)
+    )
+}
 
-In `src/main/java/com/example/<modID>/`, add a java file named `ExampleModIntegration`and populate it with the following:
+`ExampleModIntegration`
 ```java
 public final class ExampleModIntegration implements ArchExIntegration {
     public static final ExampleModIntegration INSTANCE = new ExampleModIntegration();
