@@ -20,6 +20,7 @@ In `quilt.mod.json`, add
     "init": "com.example.<modID>.ExampleMod",
     //arch-ex entrypoint?
 }
+
 ```
 In `src/main/java/com/example/<modID>/`, add the following java files:
 `ExampleModBlockGroups`
@@ -29,6 +30,7 @@ public final class ExampleModBlockGroups {
         new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "minecraft:block/stone", RecipeConfigurator.STONECUTTER, MapColor.STONE_GRAY)
     )
 }
+```
 
 `ExampleModIntegration`
 ```java
