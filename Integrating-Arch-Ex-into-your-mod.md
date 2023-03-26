@@ -20,9 +20,7 @@ In `quilt.mod.json`, add
 }
 
 ```
-In `src/main/java/com/example/<modID>/`, add the following java files:
-
-`ExampleModIntegration`
+In `src/main/java/com/example/<modID>/`, add a java file named `ExampleModIntegration` and populate it with the following:
 ```java
 public final class ExampleModIntegration implements ArchExIntegration {
     @Override
