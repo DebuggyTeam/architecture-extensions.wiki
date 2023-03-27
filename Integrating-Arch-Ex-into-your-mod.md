@@ -43,7 +43,7 @@ If your mod has a lot of blockgroups, you can do the following:
 `ExampleModBlockGroups`
 ```java
 public final class ExampleModBlockGroups {
-    public static final BlockGroup stone = BlockGroup.of(
+    public static final BlockGroup STONE = BlockGroup.of(
         new BlockGroup.GroupedBlock("stone", Blocks.STONE, (type, textureId) -> "examplemod:block/malachite", RecipeConfigurator.STONECUTTER, MapColor.LIME_GREEN)
     )
 }
