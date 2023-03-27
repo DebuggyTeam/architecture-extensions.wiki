@@ -29,7 +29,7 @@ public final class ExampleModIntegration implements ArchExIntegration {
         new BlockGroup.groupedBlock(...)
       );
       //ctx.makeArchExBlocks(BlockType type, BlockGroup... groups);
-      ctx.makeArchExBlocks(BlockType.ARCH, ExampleModBlockGroups.stone);
+      ctx.makeArchExBlocks(BlockType.ARCH, stone);
     }
 
     @Override
