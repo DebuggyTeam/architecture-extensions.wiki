@@ -65,8 +65,8 @@ public final class ExampleModIntegration implements ArchExIntegration {
     }
 
     @Override
-    public void itemGroups(Consumer<ItemGroup> itemGroupConsumer) {
-        itemGroupConsumer.accept(ArchitectureExtensions.ITEM_GROUP);
+    public void onBlockCreated(BlockGroup group, BlockType blockType, Block baseBlock, Block block) {
+        ItemGroupUtil.pull(ArchitectureExtensions.ITEM_GROUP, blockType, baseBlock, block.asItem());
     }
 }
 ```
