@@ -1,4 +1,36 @@
 [![Under Construction](https://web.archive.org/web/20091026223346/http://geocities.com/phkerourio/_borders/ICONE_EN_CONSTRUCTION.GIF)](https://web.archive.org/web/20091026223346/http://geocities.com/phkerourio/_borders/ICONE_EN_CONSTRUCTION.GIF)
+# With JSON
+If you rather use JSON to integrate with Architecture Extensions, refer to the documentation below:
+
+```json
+{
+  "only_if_present": "yeef_pineapple",
+  "base_block": "yeef_pineapple:yeef_block",
+  "textures": "yeef_pineapple:block/yeef_block"
+  "recipes": "sawing",
+  "map_color": "orange",
+  "types_to_generate": [
+    "arch", "beam"
+  ]
+}
+```
+
+`only_if_present`: Arch-Ex only generates the blocks specified in this file if this mod is present. Can be omitted or set to `null` to load the JSON regardless if the specified mod is present or not.
+
+`base_block`: The block(s) to use from your mod to generate Arch-Ex blocks with.
+
+`textures`: The textures to use.
+  - If your block is a log, use `wood_with_log`; `wood_with_stem` functions fairly similarly in the case of warped crimson.
+  - If your block has top, side and bottom textures; use `top_bottom`.
+  - If your block has top and side textures; use `top`.
+  - If your block only uses one texture for all sides; do `"yeef_pineapple:block/yeef_block"`.
+
+`recipes`: Whether to use the crafting table, stonecutter or tablesaw.
+
+`map_color`: What color will this block be on a map.
+
+`types_to_generate`: Arch-Ex will generate the blocktypes specified here.
+
 # With Gradle
 Architecture Extensions uses the Modrinth Maven, so if you are not sure on how to use the maven, [read here](https://docs.modrinth.com/docs/tutorials/maven/).
 
