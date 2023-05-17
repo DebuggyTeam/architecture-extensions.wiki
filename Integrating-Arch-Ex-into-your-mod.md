@@ -2,6 +2,7 @@
 # With JSON
 If you rather use JSON to integrate with Architecture Extensions, refer to the documentation below:
 
+For this to work, your json file(s) must be in either `src/main/resources/staticdata/architecture_extensions/example.json` or `minecraft/staticdata/architecture_extensions/example.json`
 ```json
 {
   "only_if_present": "yeef_pineapple",
