@@ -7,7 +7,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 {
   "only_if_present": "yeef_pineapple",
   "base_block": "yeef_pineapple:yeef_block",
-  "textures": "yeef_pineapple:block/yeef_block"
+  "textures": "yeef_pineapple:block/yeef_block",
   "recipes": "sawing",
   "map_color": "orange",
   "types_to_generate": [
