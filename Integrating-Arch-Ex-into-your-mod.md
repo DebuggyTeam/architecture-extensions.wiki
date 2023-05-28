@@ -24,7 +24,8 @@ For this to work, your json file(s) must be in either `src/main/resources/static
   - If your block is a log, use `wood_with_log`; `wood_with_stem` functions fairly similarly in the case of warped crimson.
   - If your block has top, side and bottom textures; use `top_bottom`.
   - If your block has top and side textures; use `top`.
-  - If your block only uses one texture for all sides; do `"yeef_pineapple:block/yeef_block"`.
+  - If your block only uses one texture for all sides; do `"all"`.
+  - If need be, you can fall back to using `"yeef_pineapple:block/yeef_block"`.
 
 `recipes`: Whether to use the crafting table, stonecutter or [tablesaw](https://github.com/DebuggyTeam/tablesaw).
 
