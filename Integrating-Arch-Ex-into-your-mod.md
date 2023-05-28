@@ -26,7 +26,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
   - If your block has top and side textures; use `top`.
   - If your block only uses one texture for all sides; do `"yeef_pineapple:block/yeef_block"`.
 
-`recipes`: Whether to use the crafting table, stonecutter or tablesaw.
+`recipes`: Whether to use the crafting table, stonecutter or [tablesaw](https://github.com/DebuggyTeam/tablesaw).
 
 `map_color`: What color will this block be on a map.
 
