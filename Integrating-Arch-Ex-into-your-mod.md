@@ -1,4 +1,6 @@
 [![Under Construction](https://web.archive.org/web/20091026223346/http://geocities.com/phkerourio/_borders/ICONE_EN_CONSTRUCTION.GIF)](https://web.archive.org/web/20091026223346/http://geocities.com/phkerourio/_borders/ICONE_EN_CONSTRUCTION.GIF)
+
+If you are running into problems with integrating Arch-Ex into your mod, join the [Debuggy](https://debuggy.gay/discord) discord for help.
 # With JSON
 If you rather use JSON to integrate with Architecture Extensions, refer to the documentation below:
 
