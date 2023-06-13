@@ -11,7 +11,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
   "base_block": "yeef_pineapple:yeef_block",
   "textures": "yeef_pineapple:block/yeef_block",
   "recipes": "sawing",
-  "map_color": "orange",
+  "map_color": "fire",
   "types_to_generate": [
     "arch", "beam"
   ]
@@ -31,7 +31,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 
 `recipes`: Whether to use the crafting table, stonecutter or [tablesaw](https://github.com/DebuggyTeam/tablesaw).
 
-`map_color`: What color will this block be on a map.
+`map_color`: What color will this block be on a map. Refer to [here](https://github.com/DebuggyTeam/architecture-extensions/blob/1.20/src/main/java/io/github/debuggyteam/architecture_extensions/util/MapColors.java#L10) for the full list of map colors.
 
 `types_to_generate`: Arch-Ex will generate the blocktypes specified here.
 
