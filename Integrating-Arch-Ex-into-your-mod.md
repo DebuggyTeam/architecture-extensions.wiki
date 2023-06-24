@@ -8,6 +8,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 ```json
 {
   "only_if_present": "yeef_pineapple",
+  "name": "yeefpineapple block"
   "base_block": "yeef_pineapple:yeef_block",
   "textures": "yeef_pineapple:block/yeef_block",
   "recipes": "sawing",
@@ -19,6 +20,8 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 ```
 
 `only_if_present`: Arch-Ex only generates the blocks specified in this file if this mod is present. Can be omitted or set to `null` to load the JSON regardless if the specified mod is present or not.
+
+`name`: This field is optional but it can be used to override a block's name.
 
 `base_block`: The block(s) to use from your mod to generate Arch-Ex blocks with.
 
