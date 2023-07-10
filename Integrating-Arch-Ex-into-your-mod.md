@@ -35,6 +35,10 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 `recipes`: The type of recipe to generate.
  - `stonecutting` makes a stonecutter recipe
  - `sawing` makes a [tablesaw](https://github.com/DebuggyTeam/tablesaw) recipe
+ - `fence_to_post` makes a crafting table recipe for converting fences to fence posts
+ - `post_to_fence` makes a crafting table recipe for converting fence posts back to fences
+ - `wall_to_post` makes a crafting table recipe for converting walls to wall posts
+ - `post_to_wall` makes a crafting table recipe for converting wall posts back to walls
 
 `map_color`: What color will this block be on a map. Refer to [here](https://github.com/DebuggyTeam/architecture-extensions/blob/1.20/src/main/java/io/github/debuggyteam/architecture_extensions/util/MapColors.java#L10) for the full list of map colors.
 
