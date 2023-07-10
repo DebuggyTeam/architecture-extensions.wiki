@@ -32,7 +32,9 @@ For this to work, your json file(s) must be in either `src/main/resources/static
   - If your block only uses one texture for all sides; do `"all"`.
   - If need be, you can fall back to using `"yeef_pineapple:block/yeef_block"`.
 
-`recipes`: Whether to use the crafting table, stonecutter or [tablesaw](https://github.com/DebuggyTeam/tablesaw).
+`recipes`: The type of recipe to generate.
+ - `stonecutting` makes a stonecutter recipe
+ - `sawing` makes a [tablesaw](https://github.com/DebuggyTeam/tablesaw) recipe
 
 `map_color`: What color will this block be on a map. Refer to [here](https://github.com/DebuggyTeam/architecture-extensions/blob/1.20/src/main/java/io/github/debuggyteam/architecture_extensions/util/MapColors.java#L10) for the full list of map colors.
 
