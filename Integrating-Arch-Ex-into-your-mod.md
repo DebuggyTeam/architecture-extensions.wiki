@@ -97,7 +97,7 @@ public final class ExampleModBlockGroups {
 # Block List
 A list of every Arch-Ex blocktype.
 
-## Stone/Processes Stone
+## Stone/Processed Stone
 ```
 arch
 octagonal_column
