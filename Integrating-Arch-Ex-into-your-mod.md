@@ -93,3 +93,39 @@ public final class ExampleModBlockGroups {
     )
 }
 ```
+
+# Block List
+A list of every Arch-Ex blocktype.
+
+## Stone/Processes Stone
+```
+arch
+octagonal_column
+round_arch
+roof
+wall_column
+wall_post
+```
+## Wood
+```
+beam
+crown_molding
+fence_post
+joist
+lattice
+round_fence_post
+transom
+post_cap
+post_lantern
+```
+# Metal
+```
+h_beam
+i_beam
+tube_metal
+```
+# Anything
+```
+facade
+rod
+```
