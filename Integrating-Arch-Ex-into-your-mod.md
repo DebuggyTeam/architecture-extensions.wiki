@@ -8,7 +8,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 ```json
 {
   "only_if_present": "yeef_pineapple",
-  "name": "yeefpineapple block"
+  "name": "yeefpineapple_block"
   "base_block": "yeef_pineapple:yeef_block",
   "textures": "yeef_pineapple:block/yeef_block",
   "recipes": "sawing",
