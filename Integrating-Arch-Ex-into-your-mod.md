@@ -129,3 +129,8 @@ tube_metal
 facade
 rod
 ```
+
+# Lang file stuff
+If you're looking to translate arch-ex: Go [here](https://github.com/DebuggyTeam/architecture-extensions/blob/1.20/src/main/resources/assets/architecture_extensions/lang/en_us.json).
+
+To give your mod's arch-ex blocks a proper name, you should put `"architecture_extensions.grouped_block.<your_mod_block": "Your Mod Block"` in your mod's lang file.
