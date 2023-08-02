@@ -35,6 +35,8 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 `recipes`: The type of recipe to generate.
  - `stonecutting` makes a stonecutter recipe
  - `sawing` makes a [tablesaw](https://github.com/DebuggyTeam/tablesaw) recipe
+ - `crafting` makes a crafting table recipe only for specific block types.
+   Note: Can generate one or more crafting recipes.
  - `fence_to_post` makes a crafting table recipe for converting fences to fence posts
  - `post_to_fence` makes a crafting table recipe for converting fence posts back to fences
  - `wall_to_post` makes a crafting table recipe for converting walls to wall posts
