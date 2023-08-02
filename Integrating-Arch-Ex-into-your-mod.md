@@ -129,7 +129,11 @@ tube_metal
 ## Anything
 ```
 facade
-rod
+```
+
+## This one very specific blocktype
+```
+rod; its just for the copper, bamboo and continuous end rods
 ```
 
 # Lang file stuff
