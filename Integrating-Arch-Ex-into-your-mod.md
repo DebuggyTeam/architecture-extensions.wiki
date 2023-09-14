@@ -42,7 +42,7 @@ For this to work, your json file(s) must be in either `src/main/resources/static
 `map_color`: What color will this block be on a map. Refer to [here](https://github.com/DebuggyTeam/architecture-extensions/blob/1.20/src/main/java/io/github/debuggyteam/architecture_extensions/util/MapColors.java#L10) for the full list of map colors.
 
 `types_to_generate`: Arch-Ex will generate the blocktypes specified here. Refer to the [block list](https://github.com/DebuggyTeam/architecture-extensions/wiki/Integrating-Arch-Ex-into-your-mod#block-list) for available types.
-  Note: Metablocktypes are supported too! (Full list: `"#wood", "#stone", "#aquatic_stone", "#processed_stone", "#brick", "#tile", "#crystal", "#terracotta", "#concrete", "#metal"`)
+  Note: Metablocktypes are supported too! (Full list: `"#wood"`, `"#stone"`, `"#aquatic_stone"`, `"#processed_stone"`, `"#brick"`, `"#tile"`, `"#crystal"`, `"#terracotta"`, `"#concrete"`, `"#metal"`)
 
 
 # With Gradle
