@@ -101,6 +101,7 @@ A list of every Arch-Ex blocktype.
 ## Stone/Processed Stone
 ```
 arch
+curve
 octagonal_column
 round_arch
 roof
